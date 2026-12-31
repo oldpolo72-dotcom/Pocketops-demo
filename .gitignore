@@ -1,0 +1,4 @@
+# Local-only build artifacts — never commit plaintext demo source or the gate code
+build_src/
+*.plain.html
+.gate_code

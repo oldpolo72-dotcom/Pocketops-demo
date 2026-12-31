@@ -1,0 +1,16 @@
+{
+  "name": "PocketOps Demo",
+  "short_name": "PocketOps",
+  "description": "PocketOps 데모 — 매장 출퇴근·급여·발주·매출 관리 앱 샘플 체험",
+  "lang": "ko",
+  "start_url": "./demo.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F3EB",
+  "theme_color": "#2F4F6F",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
